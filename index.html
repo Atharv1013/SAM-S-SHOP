@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b2d">
+  <meta name="description" content="Celebrate the season with handcrafted chocolates, cheesecakes, cookies and thoughtful Christmas gift boxes from Sam's Chocolates.">
+  <title>Sam's Chocolates | A Little Christmas Joy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">
+    <span class="festive-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <a class="announcement-message" href="#box-builder"><span aria-hidden="true">✦</span> Handmade to order · Custom boxes of 5 & 10 from ₹150 <span>Build yours →</span></a>
+    <span class="santa-flight" aria-hidden="true"><span>🦌</span><span>🛷</span><span>🎅</span></span>
+  </div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sam's Chocolates home">
+      <span class="brand-mark">S</span>
+      <span><strong>SAM’S</strong><small>CHOCOLATES</small></span>
+    </a>
+    <button class="mobile-cart-toggle cart-trigger" type="button" aria-label="Open shopping cart">Bag <span class="cart-count" id="mobile-cart-count">0</span></button>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#collection">Shop</a>
+      <a href="#kitchen">Our kitchen</a>
+      <a href="#combos">Gift boxes</a>
+      <a href="#about">Our Story</a>
+      <a href="#faq">FAQs</a>
+      <button class="nav-cta cart-trigger" type="button" aria-label="Open shopping cart">Your bag <span class="cart-count" id="cart-count">0</span> <span>↗</span></button>
+    </nav>
+  </header>
+  <nav class="shop-bar" aria-label="Shop by category">
+    <span class="shop-bar-label">SHOP</span>
+    <a href="#collection" data-filter="all">All treats</a>
+    <a href="#chocolates" data-filter="chocolates">Chocolates</a>
+    <a href="#cheesecakes" data-filter="cheesecakes">Cheesecakes</a>
+    <a href="#cookies" data-filter="cookies">Cookies</a>
+    <a href="#combos">Gift boxes</a>
+    <a class="shop-bar-featured" href="#box-builder">Build a box <span>→</span></a>
+  </nav>
+
+  <dialog class="cart-drawer" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-heading">
+      <div><p class="eyebrow">A LITTLE SOMETHING TO SHARE</p><h2 id="cart-title">Your sweet bag</h2></div>
+      <button class="cart-close" type="button" aria-label="Close shopping cart">×</button>
+    </div>
+    <div class="cart-items" id="cart-items" aria-live="polite"></div>
+    <div class="cart-summary">
+      <div class="cart-subtotal"><span>Subtotal</span><strong id="cart-total">₹0</strong></div>
+      <p>Delivery charges and gift-packaging options are confirmed on WhatsApp.</p>
+      <p class="cart-minimum-note" id="cart-minimum-note" aria-live="polite"></p>
+      <button class="button button-dark cart-checkout" id="cart-checkout" type="button" disabled>Continue to checkout <span>→</span></button>
+      <button class="cart-continue" type="button">Keep browsing</button>
+    </div>
+  </dialog>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> THE MOST WONDERFUL TIME TO GIFT</p>
+        <h1>A little Christmas<br><em>wrapped in chocolate.</em></h1>
+        <p class="hero-text">Make their season a little sweeter with handmade chocolates, festive bakes and gift boxes made to share a little joy.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#collection">Explore the collection <span>→</span></a>
+          <a class="text-link" href="#combos">Find a gift</a>
+        </div>
+        <div class="hero-note"><span class="sparkle">✳</span> Made fresh. Wrapped with love. Shared happily.</div>
+      </div>
+      <div class="hero-art">
+        <span class="hero-stamp" aria-hidden="true">MADE BY HAND <b>✳</b></span>
+        <img class="hero-photo" src="assets/hero-chocolates.jpg" alt="Assorted handcrafted chocolate truffles and pralines">
+        <div class="hero-photo-caption">A sweet little moment <span>♡</span></div>
+        <span class="hero-snow snow-one" aria-hidden="true">✳</span><span class="hero-snow snow-two" aria-hidden="true">✦</span><span class="hero-snow snow-three" aria-hidden="true">✳</span>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div><span>01</span> Small-batch & handmade</div>
+      <div><span>02</span> Thoughtful festive gifting</div>
+      <div><span>03</span> Customisable selections</div>
+    </section>
+
+    <section class="section collection-section" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE CHRISTMAS COLLECTION</p><h2>Find your <em>favourite.</em></h2></div>
+        <p>Pick a little treat, build a box to share, or find something lovely for everyone on your list.</p>
+      </div>
+      <div class="collection-tools">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="product-search" type="search" placeholder="Find a festive favourite…" aria-label="Search products"></label>
+        <div class="filter-list" role="group" aria-label="Filter products">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Everything</button>
+          <button class="filter-button" type="button" data-filter="chocolates" aria-pressed="false">Chocolates</button>
+          <button class="filter-button" type="button" data-filter="cheesecakes" aria-pressed="false">Cheesecakes</button>
+          <button class="filter-button" type="button" data-filter="cookies" aria-pressed="false">Cookies</button>
+        </div>
+        <p class="filter-status" id="filter-status" aria-live="polite"></p>
+      </div>
+
+      <div class="category-heading" id="chocolates"><span>01</span><h3>Handcrafted chocolates</h3><i></i></div>
+      <div class="product-grid">
+        <article class="product-card" data-category="chocolates">
+          <div class="product-visual visual-plain"><img class="product-photo" src="assets/plain-chocolates.jpg" alt="Handmade plain chocolate pieces"><span class="visual-label">THE CLASSIC</span></div>
+          <div class="product-info"><div><h4>Plain Chocolates</h4><p>Simple, smooth and timeless.</p></div><span class="price-tag">from ₹20</span></div>
+          <div class="price-lines"><span>Big · 10 g <b>₹30 each</b></span><span>Small · 5 g <b>₹20 each</b></span></div>
+          <label class="picker-label" for="plain-size">Choose size</label>
+          <select class="cart-variant" id="plain-size" aria-label="Choose plain chocolate size"><option value="Small · 5 g" data-price="20">Small · 5 g — ₹20 each</option><option value="Big · 10 g" data-price="30">Big · 10 g — ₹30 each</option></select>
+          <button class="add-order" type="button">Add to cart <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="chocolates">
+          <div class="product-visual visual-flavour"><img class="product-photo" src="assets/flavoured-chocolates.jpg" alt="Colourful flavoured chocolates"><span class="visual-label">A LITTLE FUN</span></div>
+          <div class="product-info"><div><h4>Flavoured Chocolates</h4><p>A colourful twist on a favourite.</p></div><span class="price-tag">from ₹25</span></div>
+          <div class="flavour-list">Butterscotch · Mint · Rose<br>Mango · Pineapple · Strawberry</div>
+          <div class="price-lines"><span>Big <b>₹40 each</b></span><span>Small <b>₹25 each</b></span></div>
+          <label class="picker-label" for="flavour-choice">Choose flavour</label>
+          <select class="cart-flavour" id="flavour-choice" aria-label="Choose chocolate flavour"><option>Butterscotch</option><option>Mint</option><option>Rose</option><option>Mango</option><option>Pineapple</option><option>Strawberry</option></select>
+          <label class="picker-label" for="flavour-size">Choose size</label>
+          <select class="cart-variant" id="flavour-size" aria-label="Choose flavoured chocolate size"><option value="Small · 5 g" data-price="25">Small · 5 g — ₹25 each</option><option value="Big" data-price="40">Big — ₹40 each</option></select>
+          <button class="add-order" type="button">Add to cart <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="chocolates">
+          <div class="product-visual visual-filled"><img class="product-photo" src="assets/premium-filled.jpg" alt="Premium filled chocolates with rich centres"><span class="visual-label">THE INDULGENCE</span></div>
+          <div class="product-info"><div><h4>Premium Filled</h4><p>Rich fillings and premium ingredients for an indulgent bite.</p></div><span class="price-tag">from ₹40</span></div>
+          <div class="price-lines"><span>Gulkand Filled <b>₹40 each</b></span><span>Dry Fruit Filled <b>₹50 each</b></span><span>Oreo Filled · single size <b>₹40 each</b></span></div>
+          <label class="picker-label" for="premium-choice">Choose filling</label>
+          <select class="cart-variant" id="premium-choice" aria-label="Choose premium chocolate filling"><option value="Gulkand Filled" data-price="40">Gulkand Filled — ₹40</option><option value="Dry Fruit Filled" data-price="50">Dry Fruit Filled — ₹50</option><option value="Oreo Filled · single size" data-price="40">Oreo Filled — ₹40</option></select>
+          <button class="add-order" type="button">Add to cart <span>+</span></button>
+        </article>
+      </div>
+
+      <div class="category-heading category-next"><span>02</span><h3>Cheesecakes & cookies</h3><i></i><small>THE NEW FAVOURITES</small></div>
+      <div class="product-grid">
+        <article class="product-card" id="cheesecakes" data-category="cheesecakes">
+          <div class="product-visual visual-biscoff"><img class="product-photo" src="assets/biscoff-cheesecake.jpg" alt="Creamy Biscoff cheesecake slice"><span class="visual-label">CARAMEL DREAM</span></div>
+          <div class="product-info"><div><h4>Biscoff Cheesecake</h4><p>Creamy cheesecake with a spiced biscuit finish.</p></div></div>
+          <div class="price-lines"><span>Per slice <b>₹215</b></span></div>
+          <button class="add-order" type="button" data-price="215">Add to cart <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="cheesecakes">
+          <div class="product-visual visual-newyork"><img class="product-photo" src="assets/new-york-cheesecake.jpg" alt="Classic New York cheesecake slice"><span class="visual-label">THE TIMELESS ONE</span></div>
+          <div class="product-info"><div><h4>New York Cheesecake</h4><p>Rich, velvety and beautifully classic.</p></div></div>
+          <div class="price-lines"><span>Per slice <b>₹190</b></span></div>
+          <button class="add-order" type="button" data-price="190">Add to cart <span>+</span></button>
+        </article>
+        <article class="product-card" id="cookies" data-category="cookies">
+          <div class="product-visual visual-cookie"><img class="product-photo" src="assets/choco-chip-cookies.jpg" alt="Freshly baked chocolate chip cookies"><span class="visual-label">FRESHLY BAKED</span></div>
+          <div class="product-info"><div><h4>Choco Chip Cookies</h4><p>Golden, buttery cookies with chocolate chips.</p></div></div>
+          <div class="price-lines"><span>250 g pack <b>₹180</b></span></div>
+          <button class="add-order" type="button" data-price="180" data-variant="250 g pack">Add to cart <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="cookies">
+          <div class="product-visual visual-double"><img class="product-photo" src="assets/double-choco-cookies.jpg" alt="Double chocolate chip cookies"><span class="visual-label">DOUBLE THE CHOCOLATE</span></div>
+          <div class="product-info"><div><h4>Double Choco Chip Cookies</h4><p>Deep chocolate cookie, extra chocolate chips.</p></div></div>
+          <div class="price-lines"><span>250 g pack <b>₹230</b></span></div>
+          <button class="add-order" type="button" data-price="230" data-variant="250 g pack">Add to cart <span>+</span></button>
+        </article>
+        <article class="product-card" data-category="cookies">
+          <div class="product-visual visual-butter"><img class="product-photo" src="assets/butter-cookies.jpg" alt="Golden butter cookies"><span class="visual-label">MELT-IN-YOUR-MOUTH</span></div>
+          <div class="product-info"><div><h4>Butter Cookies</h4><p>Delicate, crisp and wonderfully buttery.</p></div></div>
+          <div class="price-lines"><span>250 g pack <b>₹200</b></span></div>
+          <button class="add-order" type="button" data-price="200" data-variant="250 g pack">Add to cart <span>+</span></button>
+        </article>
+      </div>
+      <p class="price-note">Cookies are packed in 250 g portions. Please order cheesecakes and larger quantities in advance.</p>
+    </section>
+
+    <section class="kitchen-section section" id="kitchen">
+      <div class="section-heading">
+        <div><p class="eyebrow">REAL MOMENTS · MADE BY HAND</p><h2>A little peek into <em>our kitchen.</em></h2></div>
+        <p>From cookie dough to that first chocolate-filled bite, here are a few glimpses of the treats we make with love.</p>
+      </div>
+      <div class="kitchen-gallery">
+        <figure class="kitchen-card kitchen-feature">
+          <img src="assets/kitchen-cookie-melty.jpeg" alt="A chocolate chip cookie broken open to show its warm, gooey chocolate centre" loading="lazy" decoding="async">
+          <figcaption><span>THE MELTY MIDDLE</span><strong>That melty middle moment.</strong></figcaption>
+        </figure>
+        <figure class="kitchen-card">
+          <img src="assets/kitchen-cookie-tray.jpeg" alt="Homemade chocolate chip cookie dough arranged on a baking tray" loading="lazy" decoding="async">
+          <figcaption><span>READY FOR THE OVEN</span><strong>Rolled and topped by hand.</strong></figcaption>
+        </figure>
+        <figure class="kitchen-card">
+          <img src="assets/kitchen-cookies-baked.jpeg" alt="A batch of freshly baked homemade chocolate chip cookies" loading="lazy" decoding="async">
+          <figcaption><span>FRESH FROM THE KITCHEN</span><strong>A little batch of cookie joy.</strong></figcaption>
+        </figure>
+        <figure class="kitchen-card">
+          <img src="assets/kitchen-biscoff-cheesecake.jpeg" alt="Homemade Biscoff cheesecake topped with a biscuit and cookie crumbs" loading="lazy" decoding="async">
+          <figcaption><span>A CHEESECAKE MOMENT</span><strong>Biscoff, cream and a little crumbly finish.</strong></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="combo-section" id="combos">
+      <div class="combo-copy">
+        <p class="eyebrow">A LITTLE SOMETHING TO SHARE</p><h2>Give a box<br><em>full of wonder.</em></h2>
+        <p>Choose a ready-to-gift chocolate box or tell us how you’d like to make it your own. A lovely little surprise for hosts, friends and everyone on your nice list.</p>
+        <a class="button button-light" href="#box-builder">Build a Christmas box <span>→</span></a>
+      </div>
+      <div class="combo-options"><img class="combo-photo" src="assets/gift-combo.jpg" alt="Gift box filled with assorted chocolates">
+        <div class="box-builder" id="box-builder">
+          <div class="builder-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h3>Build your chocolate box</h3></div><span aria-hidden="true">✳</span></div>
+          <label class="builder-label" for="box-size">Choose your box</label>
+          <select class="builder-select" id="box-size">
+            <option value="5">Box of 5 · ₹150</option>
+            <option value="10">Box of 10 · ₹250</option>
+          </select>
+          <div class="builder-progress-heading"><span>Your selection</span><strong id="box-progress-label">0 of 5 selected</strong></div>
+          <div class="builder-progress" id="box-progress" role="progressbar" aria-label="Chocolate box selection progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0"><span id="box-progress-fill"></span></div>
+          <div class="box-preview" id="box-preview" aria-hidden="true"></div>
+          <div class="builder-controls">
+            <div><label class="builder-label" for="box-flavour">Chocolate</label><select class="builder-select" id="box-flavour"><option value="Plain">Plain</option><option value="Butterscotch">Butterscotch</option><option value="Mint">Mint</option><option value="Rose">Rose</option><option value="Mango">Mango</option><option value="Pineapple">Pineapple</option><option value="Strawberry">Strawberry</option></select></div>
+            <div><label class="builder-label" for="box-chocolate-size">Size</label><select class="builder-select" id="box-chocolate-size"><option value="Small">Small · 5 g</option><option value="Big">Big · 10 g</option></select></div>
+            <div><label class="builder-label" for="box-quantity">Quantity</label><select class="builder-select" id="box-quantity"><option value="1">1 piece</option></select></div>
+          </div>
+          <button class="builder-add-piece" id="add-box-pieces" type="button">Add selected chocolate <span>+</span></button>
+          <ul class="builder-selection" id="builder-selection" aria-label="Selected chocolates"></ul>
+          <div class="builder-bottom">
+            <button class="builder-reset" id="reset-box" type="button" disabled>Start over</button>
+            <p id="builder-status" aria-live="polite">Choose chocolates to fill your box.</p>
+          </div>
+          <button class="button button-light builder-add-cart" id="add-custom-box" type="button" disabled><span id="custom-box-price">Add custom box · ₹150</span><span>→</span></button>
+          <p class="combo-footnote">Plain & flavoured chocolates only · Box price is fixed</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section" id="faq">
+      <div class="section-heading">
+        <div><p class="eyebrow">A FEW LITTLE DETAILS</p><h2>Good to <em>know.</em></h2></div>
+        <p>Planning a gift or a get-together? Here are a few helpful notes before you order.</p>
+      </div>
+      <div class="faq-list">
+        <details><summary>How far ahead should I place my Christmas order?</summary><p>Everything is handcrafted fresh to order, so we recommend getting in touch early—especially for whole cheesecakes, larger quantities and custom gift boxes.</p></details>
+        <details><summary>Can I customise a chocolate gift box?</summary><p>Absolutely. Choose from plain and flavoured chocolates for our boxes of 5 or 10, and include your preferred mix in the order message.</p></details>
+        <details><summary>How do I confirm availability and delivery?</summary><p>Send your order through WhatsApp and we’ll confirm availability, timing and any collection or delivery details with you directly.</p></details>
+      </div>
+    </section>
+
+    <section class="why-section section" id="about">
+      <div class="why-art"><div class="why-seal">SAM’S<br><b>✳</b><br>MADE WITH LOVE</div><div class="why-note">A little sweetness<br>goes a long way.</div></div>
+      <div class="why-copy"><p class="eyebrow">A NOTE FROM US</p><h2>Good things<br>are made <em>with love.</em></h2>
+        <p>At Sam’s Chocolates, every treat is made to turn an ordinary moment into a special one. We believe in thoughtful details, lovely flavours and the happiness of sharing something homemade.</p>
+        <ul><li><span>✳</span> Handmade with quality ingredients</li><li><span>✳</span> Customisable chocolate combos</li><li><span>✳</span> Freshly crafted on order</li><li><span>✳</span> Lovely for gifting and celebrations</li></ul>
+      </div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="order-inner">
+        <p class="eyebrow">LET’S MAKE IT SWEET</p><h2>Ready to <em>order?</em></h2>
+        <p class="order-sub">Tell us what caught your eye. We’ll help you put together something lovely.</p>
+        <div class="order-panel">
+          <div class="order-details"><span class="order-icon">✉</span><h3>Place your order</h3><p>Minimum order: 10 individual chocolate pieces. One custom box of 5 may be ordered on its own. Cheesecake slices and 250 g cookie packs can be requested individually.</p><div class="contact-number">90451 13764</div><small>Availability, delivery charges and gift packaging are confirmed on WhatsApp.</small></div>
+          <form id="order-form">
+            <label for="customer">Your name</label><input id="customer" name="customer" placeholder="What should we call you?" required>
+            <label for="selection">Your order or request</label><textarea id="selection" name="selection" rows="4" placeholder="Add items from your bag or describe a custom request..." required></textarea>
+            <label for="recipient">Recipient name (optional)</label><input id="recipient" name="recipient" maxlength="80" placeholder="Who is this gift for?">
+            <label for="fulfillment">Delivery or collection</label>
+            <select id="fulfillment" name="fulfillment" required>
+              <option value="" selected disabled>Choose your preference</option>
+              <option value="Collection">Collection</option>
+              <option value="Delivery (availability and charges to be confirmed)">Delivery</option>
+            </select>
+            <label for="delivery-area">Delivery area (optional)</label><input id="delivery-area" name="delivery-area" maxlength="120" placeholder="Your area or neighbourhood">
+            <label class="gift-packaging-choice" for="gift-packaging"><input id="gift-packaging" name="gift-packaging" type="checkbox"><span>I'd like gift packaging; please confirm options and any charges.</span></label>
+            <label for="gift-message">Gift message (optional)</label><textarea id="gift-message" name="gift-message" rows="3" maxlength="250" placeholder="Add a short note for the recipient..."></textarea>
+            <label for="date">Preferred date (optional)</label><input id="date" name="date" type="date">
+            <button class="button button-dark submit-button" type="submit">Review your order <span>→</span></button>
+            <p class="form-note">Review the details before choosing to open WhatsApp. Custom requests are confirmed with Sam.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="order-confirmation" id="order-confirmation" aria-labelledby="confirmation-title">
+    <div class="confirmation-heading">
+      <div><p class="eyebrow">ONE LAST LOOK</p><h2 id="confirmation-title">Review your request</h2></div>
+      <button class="cart-close" id="close-confirmation" type="button" aria-label="Close order review">×</button>
+    </div>
+    <div class="confirmation-summary" id="confirmation-summary" aria-live="polite"></div>
+    <p class="confirmation-note">Nothing is sent yet. Availability, delivery charges, gift-packaging options and the final total will be confirmed on WhatsApp.</p>
+    <div class="confirmation-actions">
+      <button class="cart-continue" id="edit-order" type="button">Go back and edit</button>
+      <button class="button button-dark" id="confirm-whatsapp" type="button">Continue to WhatsApp <span>↗</span></button>
+    </div>
+  </dialog>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span><strong>SAM’S</strong><small>CHOCOLATES</small></span></a>
+    <p>A little Christmas joy, made by hand.<br>With love, Sumriddhi Tandon</p>
+    <a class="back-to-top" href="#home">Back to the top ↑</a>
+    <div class="footer-bottom"><span>© <span id="year"></span> Sam’s Chocolates</span><span>Made with ♥</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
